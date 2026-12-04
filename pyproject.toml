@@ -1,0 +1,18 @@
+[project]
+name = "garmin-zwift-merger"
+version = "0.1.0"
+description = "Identify, back up, and merge duplicate Garmin Connect and Zwift .FIT activities"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "yeforriak", email = "yeforriak@gmail.com" },
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fit-tool>=0.10.0",
+    "garminconnect>=0.2.36",
+]
+
+[project.urls]
+Repository = "https://github.com/yeforriak/garmin-zwift-merger"
+Issues = "https://github.com/yeforriak/garmin-zwift-merger/issues"
